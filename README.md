@@ -4,7 +4,6 @@ Samuel Opoku Acheampong | 22472219
 
 [GitHub repository](https://github.com/sammie-py/dcit201-assignment1-java-22472219)
 
-Run each block from the main project folder using JDK 21.
 
 ## Q1 - Encapsulation
 
